@@ -10,9 +10,9 @@ I'm an independent AI Implementation Consultant. I run small-business engagement
 | [**Breadsync: Revenue & Retention Dashboard**](https://github.com/jxnwrxght/breadsync-revenue-retention-dashboard) | A live revenue and retention system for a small SaaS. Tracked ~6x MRR growth in 7 months and caught a churn spike (9.3% to 20.6%). The retention emails that followed raised trial-to-paid conversion 4.8 points. |
 | [**Community Healing Zone: Partner Outreach**](https://github.com/jxnwrxght/community-healing-zone-outreach) | The volunteer mutual aid group I founded and run in DC. AI-assisted research and drafting cut partner outreach time per lead by 46%. |
 
-### Other projects
+### Practice projects
 
-- [Northstar renewal intake pilot](https://github.com/jxnwrxght/northstar-renewal-intake-pilot): an n8n pilot that sorts incoming renewal documents, checks they're complete, and sends unclear cases to a person. Built for a made-up firm to practice scoping a first AI pilot.
+- [Northstar renewal intake pilot](https://github.com/jxnwrxght/northstar-renewal-intake-pilot) *(prototype)*: an n8n pilot that sorts incoming renewal documents, checks they're complete, and sends unclear cases to a person. Built for a made-up firm to practice scoping a first AI pilot.
 
 ### Tools I use
 
